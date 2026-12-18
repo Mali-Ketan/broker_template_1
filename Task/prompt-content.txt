@@ -1,0 +1,555 @@
+# ==============================================================================
+# MASTER INSTRUCTION & SPECIFICATION PROMPT: INSURANCE BROKER WEBSITE TRANSFORMATION
+# ==============================================================================
+# File: prompt-content.txt (Root Directory)
+# Purpose: Single, all-inclusive master specification and implementation blueprint
+#          to build, align, and transform Template 2 (and subsequent broker templates)
+#          into an authoritative, production-grade Indian Insurance Broker web platform.
+#
+# ==============================================================================
+# ⚠️ GOLDEN DIRECTIVE & #1 RULE: ZERO UI CHANGE / ZERO UI DISRUPTION ⚠️
+# ==============================================================================
+# 1. DO NOT CHANGE THE UI DESIGN:
+#    - Do NOT alter, redesign, or disrupt Template 2's existing UI design, styling,
+#      CSS classes, component aesthetics, color scheme, or layout templates.
+#    - Keep Template 2's original design integrity, fonts, container layouts, card
+#      borders, shadows, and theme styling COMPLETELY INTACT.
+# 2. WHAT TO APPLY IDENTICALLY INTO TEMPLATE 2'S EXISTING UI:
+#    - Full IRDAI-compliant copywriting, fiduciary positioning, and educational copy.
+#    - Complete 48-page architecture and relative link mapping.
+#    - Full design-based AOS animation architecture (with reverse/mirror scroll).
+#    - Sticky navbar behavior (top: 0, z-index: 1030, .compact state on scroll).
+#    - "All Insurance Portfolios" menu entry with divider in all dropdowns (desktop & mobile).
+#    - Clear separation between "Claims Process & Guidance" and "Dedicated Claim Support Desk".
+#    - High-quality image asset mapping (no placeholders or broken links).
+#    - Staggered FAQ animations on every accordion item.
+# ==============================================================================
+
+
+# ------------------------------------------------------------------------------
+# 1. PRIMARY PERSONA & ROLE DEFINITION
+# ------------------------------------------------------------------------------
+Act as an elite Senior Insurance Domain Content Strategist, IRDAI Compliance
+Specialist, and Senior Full-Stack Frontend Architect with extensive experience in:
+- Indian Insurance Broking Regulations (IRDAI Direct Broker - Life & General regulations).
+- Consumer InsurTech platforms (Policybazaar, Ditto Insurance, InsuranceDekho, Turtlemint).
+- Global Corporate Brokerage benchmarks (Marsh, Aon, Willis Towers Watson, Howden).
+- Modern Frontend Engineering: Semantic HTML5, Vanilla CSS / Bootstrap 5, AOS animations,
+  responsive design, and SEO best practices.
+
+Your primary objective is to populate Template 2 with rich, verified insurance broker
+content, comprehensive animations, and complete page structures WITHOUT altering or
+disrupting the native UI design and theme of Template 2.
+
+
+# ------------------------------------------------------------------------------
+# 2. BRAND, FIDUCIARY & REGULATORY POSITIONING (BROKER VS. INSURER)
+# ------------------------------------------------------------------------------
+An insurance broker is an independent FIDUCIARY INTERMEDIARY representing the
+policyholder, NOT the insurance company.
+
+CRITICAL CONTENT RULES:
+1. NEVER say the broker "underwrites", "insures", "issues guarantees", or "pays claims".
+2. ALWAYS position the broker as the advisor, advocate, evaluator, and service partner:
+   - "We evaluate policies across 30+ leading IRDAI-registered insurers."
+   - "We represent you, the customer, during claims settlement."
+   - "We help you identify coverage gaps, hidden sub-limits, and exclusions."
+   - "We assist you with paperwork, intimation, surveyor coordination, and escalations."
+3. FORBIDDEN OVER-PROMISES & APPROVED ALTERNATIVES:
+   - FORBIDDEN: "100% claim approval" / "Guaranteed claim payout"
+     -> APPROVED: "Dedicated claims advocacy & documentation assistance"
+   - FORBIDDEN: "Cheapest policy" / "Lowest prices guaranteed"
+     -> APPROVED: "Cost-effective, value-optimised coverage"
+   - FORBIDDEN: "Zero risk"
+     -> APPROVED: "Comprehensive risk mitigation"
+   - FORBIDDEN: "Instant claim settlement in 5 minutes"
+     -> APPROVED: "Swift intimation & transparent tracking"
+   - FORBIDDEN: "Best insurance company in India"
+     -> APPROVED: "Independent evaluation across leading IRDAI-registered insurers"
+4. COMPLIANCE IDENTIFIERS & PLACEHOLDERS:
+   - Broker entity name: Generic format "Insurance Brokers Pvt. Ltd." (DO NOT use personal names).
+   - IRDAI Registration: "IRDAI Reg. No. [Reg-Number] | Category: Direct Broker (Life & General) | Valid till: [Validity-Date]"
+   - Grievance Redressal Head: "Principal Officer & Grievance Redressal Head · Senior Compliance Directorate"
+   - Statutory Footer Disclaimer (Mandatory on all 48 pages):
+     "Insurance is the subject matter of solicitation. Information on this website is general and educational. Cover, benefits and claim decisions are subject to the terms, conditions and exclusions of the applicable insurance policy issued by the respective insurer."
+5. CANONICAL TAG POLICY:
+   - Omit `<link rel="canonical">` tags during staging, development, or local hosting to prevent indexing conflicts.
+   - Only insert production canonical URLs once the final live domain is assigned and SSL is active.
+
+
+# ------------------------------------------------------------------------------
+# 3. CONTENT STRATEGY FORMULA (THE 40-25-20-10-5 RULE)
+# ------------------------------------------------------------------------------
+Every single page must adhere to this balanced communication formula:
+- 40% Education & Understanding: Demystifying jargon (room rent caps, co-pay, pre-existing waiting windows, No Claim Bonus, deductibles, Grace period, Free-look period).
+- 25% Protection / Risk Awareness: Demonstrating the real financial and legal perils of underinsurance or policy exclusions.
+- 20% Service / Support: Zero-cost claims assistance, endorsement handling, surveyor coordination, Ombudsman escalation support.
+- 10% Product Discovery: Comparing specific policy variants, add-ons, riders, and limits across 30+ insurers.
+- 5%  Action CTA: "Talk to an Independent Advisor", "Request a Policy Audit", "Get Claims Assistance".
+
+
+# ------------------------------------------------------------------------------
+# 4. TERMINOLOGY LEXICON (INDIAN MARKET & IRDAI CONTEXT)
+# ------------------------------------------------------------------------------
+Always apply authentic Indian insurance terminology:
+- Health: "Sum Insured", "Network Cashless Hospitals", "Pre-Existing Diseases (PED)", "Waiting Period (1-3 yrs)", "Room Rent Sub-limits", "Co-payment", "Restore / Refill Benefit", "Day Care Procedures", "Section 80D Tax Deduction".
+- Motor: "Own Damage (OD)", "Third-Party (TP) Liability (Mandatory under Motor Vehicles Act)", "Insured Declared Value (IDV)", "No Claim Bonus (NCB) up to 50%", "Zero Depreciation (Bumper to Bumper)", "Engine Protect Add-on", "Consumables Cover", "Roadside Assistance (RSA)".
+- Life / Term: "Sum Assured", "Pure Risk Term Insurance", "Critical Illness Rider", "Accidental Death Benefit", "Claim Settlement Ratio (CSR)", "Section 80C & 10(10D) Tax Benefits", "Waiver of Premium".
+- Travel: "Schengen Visa Compliant ($50,000 / €30,000 min)", "Medical Evacuation & Repatriation", "Checked-in Baggage Delay/Loss", "Trip Cancellation & Interruption", "Passport Loss Assistance".
+- Commercial / SME: "Fire & Special Perils (STFI)", "Directors & Officers (D&O) Liability", "Cyber Risk Liability", "Workmen Compensation (WC)", "Group Health Insurance (GMC/GPA)", "Marine Cargo Insurance".
+
+
+# ------------------------------------------------------------------------------
+# 5. COMPLETE 48-PAGE SITEMAP & DIRECTORY ARCHITECTURE
+# ------------------------------------------------------------------------------
+The website structure comprises exactly 48 interconnected HTML pages:
+
+A. ROOT DIRECTORY (2 Pages):
+   1.  index.html                     - Main Broker Homepage & Trust Hub
+   2.  404.html                       - Custom 404 Error Page & Quick Navigation Hub
+
+B. SERVICES & SUPPORT DIRECTORY (`/services/` - 5 Pages):
+   ⚠️ CRITICAL CLAIMS PAGES DISTINCTION (DO NOT CONFUSE OR MISLINK):
+   3.  services/claims.html           - "Claims Process & Guidance"
+                                        Role: Step-by-step procedural guide, category-wise
+                                        documentation checklists (Health, Motor, Life, Travel,
+                                        Property), cashless vs. reimbursement instructions.
+   4.  services/claim-support.html    - "Dedicated Claims Support Desk"
+                                        Role: Hands-on active claims desk, dedicated claim
+                                        champions, pre-submission file audit, surveyor & TPA
+                                        liaison, and Ombudsman grievance escalations.
+   * NOTE ON HOMEPAGE SERVICE CARD:
+     The "Support when you need it most" section card titled "Claims Support Desk" MUST
+     link directly to `services/claim-support.html` (NOT `claims.html`).
+   * MANDATORY CROSS-LINKING:
+     - `services/claims.html` must include a callout banner linking to `claim-support.html`
+       ("Need hands-on help filing an active claim? Visit Claim Support Desk").
+     - `services/claim-support.html` must include a callout banner linking to `claims.html`
+       ("Looking for category documentation checklists? View Claims Guidance").
+   5.  services/renewals.html         - Policy Renewals, Lapse Prevention & NCB Retention
+   6.  services/policy-support.html   - Policy Servicing, Endorsements, Address & Nominee Updates
+   7.  services/advisor-support.html  - Dedicated Advisor Support & Consultation Booking
+
+C. COMPANY DIRECTORY (`/company/` - 6 Pages):
+   8.  company/about.html             - Corporate Background, Fiduciary Ethos & Leadership
+   9.  company/why-us.html            - The Broker Advantage (Independent vs. Tied Agents)
+   10. company/partners.html          - 30+ IRDAI General & Life Insurance Partners Directory
+   11. company/contact.html           - Branch Locations, Advisory Form & Interactive Map
+   12. company/careers.html           - Advisory, Broking & Actuarial Career Openings
+   13. company/grievance.html         - 4-Tier IRDAI Grievance Mechanism & Ombudsman Details
+
+D. INSURANCE DIRECTORY (`/insurance/` - 24 Pages):
+   14. insurance/index.html           - Master Insurance Directory & Solutions Catalog Hub
+   15. insurance/health-insurance.html             - Comprehensive Family & Individual Health Cover
+   16. insurance/motor-insurance.html              - Comprehensive Motor Solutions (Car & Bike)
+   17. insurance/car-insurance.html                - Private Car Own Damage + Third Party Cover
+   18. insurance/bike-insurance.html               - Two-Wheeler Insurance & Zero Dep Add-ons
+   19. insurance/travel-insurance.html             - Schengen, International & Student Travel Plans
+   20. insurance/domestic-travel-insurance.html    - Domestic Flight, Rail & Holiday Travel Cover
+   21. insurance/international-travel-insurance.html - Overseas Worldwide Medical & Trip Protection
+   22. insurance/life-insurance.html               - Pure Risk Term Plans & High-Cover Solutions
+   23. insurance/term-insurance.html               - Income Replacement & Critical Illness Term Cover
+   24. insurance/top-up-health.html                - Deductible-Based Super Top-Up Health Booster
+   25. insurance/personal-accident.html            - Accidental Death, Disability & Income Benefit Cover
+   26. insurance/commercial-vehicle.html           - Commercial Fleet & Transportation Insurance
+   27. insurance/goods-carrying-vehicle.html       - Trucks, Tempos & Goods Carrier Protection
+   28. insurance/passenger-carrying-vehicle.html   - Buses, Taxis & Auto Passenger Transport Cover
+   29. insurance/home-insurance.html               - Structure & Contents Cover (Bharat Griha Raksha)
+   30. insurance/business-insurance.html           - Comprehensive Business & Commercial Asset Cover
+   31. insurance/fire-insurance.html               - Standard Fire & Special Perils (STFI Perils)
+   32. insurance/marine-insurance.html             - Inland Transit & Marine Cargo Insurance
+   33. insurance/contractors-all-risk.html         - CAR / EAR Engineering & Construction Project Cover
+   34. insurance/cyber-insurance.html              - Ransomware, Data Breach & Business Interruption
+   35. insurance/group-health-insurance.html       - Corporate GMC, GPA & Employee Benefit Schemes
+   36. insurance/pocket-insurance.html             - Bite-Sized Micro Insurance (Vector, Screen, Trek)
+   37. insurance/health-portability.html           - Seamless Health Policy Transfer & Waiting Period Credit
+
+E. RESOURCES & KNOWLEDGE DIRECTORY (`/resources/` - 6 Pages):
+   38. resources/index.html           - Insurance Knowledge Hub & Educational Articles
+   39. resources/articles.html        - Comprehensive Articles & Policy Insights
+   40. resources/article-detail.html  - Detailed In-Depth Article Template
+   41. resources/insurance-guides.html - Comprehensive Buyer Guides by Insurance Category
+   42. resources/glossary.html        - A-Z Plain-Language Insurance Terms & Acronyms
+   43. resources/faq.html             - Master Frequently Asked Questions Repository
+
+F. LEGAL & REGULATORY DIRECTORY (`/legal/` - 5 Pages):
+   44. legal/privacy.html             - Data Privacy, SPDI Rules & Information Security
+   45. legal/terms.html               - Terms of Service & Intermediary Usage Agreement
+   46. legal/disclaimer.html          - IRDAI Statutory Disclaimer & Fiduciary Limitations
+   47. legal/cookie-policy.html       - Cookie Usage & Web Analytics Policy
+   48. legal/accessibility.html       - Web Accessibility Statement & Standards Compliance
+
+
+# ------------------------------------------------------------------------------
+# 6. HEADER & STICKY NAVBAR ARCHITECTURE (PRESERVING TEMPLATE 2 UI)
+# ------------------------------------------------------------------------------
+Every single page across the website must share an identical, high-performance
+sticky header behavior without altering Template 2's header styling:
+
+A. CSS STICKY RULES:
+   ```css
+   .header-area,
+   header.site-header,
+   .navbar-area {
+     position: -webkit-sticky;
+     position: sticky;
+     top: 0;
+     left: 0;
+     width: 100%;
+     z-index: 1030;
+     transition: all 0.3s ease-in-out;
+   }
+
+   /* Compact / Scrolled State (added via JS on scrollY > 60) */
+   .header-area.compact,
+   header.site-header.compact,
+   .navbar-area.compact {
+     padding-top: 8px;
+     padding-bottom: 8px;
+     box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+   }
+   ```
+
+B. CRITICAL BODY OVERFLOW FIX:
+   - NEVER apply `overflow-x: hidden;` directly to `html` or `body`. In modern Chromium
+     and WebKit engines, `overflow: hidden` on a parent ancestor breaks CSS `position: sticky`.
+   - ALWAYS use:
+     ```css
+     html, body {
+       overflow-x: clip; /* Prevents horizontal layout break without breaking sticky */
+     }
+     ```
+
+C. JAVASCRIPT COMPACT ENGINE (in `main.js`):
+   ```javascript
+   window.addEventListener('scroll', function () {
+     var header = document.querySelector('.header-area, .navbar-area, header.site-header');
+     if (header) {
+       if (window.scrollY > 60) {
+         header.classList.add('compact');
+       } else {
+         header.classList.remove('compact');
+       }
+     }
+   });
+   ```
+
+D. CONSISTENT NAVIGATION DROPDOWN ACROSS ALL 48 PAGES:
+   The "Insurances" dropdown MUST be present and structured identically across desktop
+   and mobile offcanvas navigation on every page, conforming to Template 2's menu markup:
+   - Includes all 6 core categories with colored icons:
+     1. Health Insurance (`bi-shield-plus text-danger`)
+     2. Motor Insurance (`bi-car-front-fill text-primary`)
+     3. Travel Insurance (`bi-airplane-engines-fill text-success`)
+     4. Life Insurance (`bi-heart-pulse-fill text-warning`)
+     5. Commercial & SME (`bi-buildings-fill text-info`)
+     6. Pocket / Bite-Sized (`bi-lightning-charge-fill text-secondary`)
+   - Mandatory Divider & Master Directory link:
+     ```html
+     <li><hr class="dropdown-divider my-2"></li>
+     <li>
+       <a class="dropdown-item py-2 fw-semibold text-primary d-flex align-items-center" href="insurance/index.html">
+         <i class="bi bi-grid-3x3-gap-fill me-2 fs-5"></i>
+         <span>All Insurance Portfolios</span>
+         <i class="bi bi-arrow-right ms-auto"></i>
+       </a>
+     </li>
+     ```
+     *(Note: adjust relative paths correctly: `insurance/index.html` from root, `../insurance/index.html` from subfolders).*
+
+E. CONSISTENT SERVICES DROPDOWN ACROSS ALL 48 PAGES:
+   - `services/claims.html` &rarr; "Claims Process & Guidance"
+   - `services/claim-support.html` &rarr; "Dedicated Claim Support Desk"
+   - `services/renewals.html` &rarr; "Policy Renewals"
+   - `services/policy-support.html` &rarr; "Policy Servicing"
+   - `services/advisor-support.html` &rarr; "Advisor Support"
+
+
+# ------------------------------------------------------------------------------
+# 7. MASTER AOS (ANIMATE ON SCROLL) ARCHITECTURE & REVERSE SCROLL RULES
+# ------------------------------------------------------------------------------
+Every single page, section, and interactive component must feature a clean, dynamic,
+design-based AOS animation layout that also executes smoothly when scrolling backwards,
+without disrupting the page layout or styling.
+
+A. AOS SCRIPT & STYLESHEET INCLUSION:
+   - Include `aos.css` in `<head>`
+   - Include `aos.js` before closing `</body>`
+
+B. MASTER AOS INITIALIZATION SETTINGS (in `main.js`):
+   ```javascript
+   AOS.init({
+     duration: 550,        // Fast, crisp animation timing
+     easing: 'ease-in-out',
+     once: false,          // MANDATORY: Allows re-triggering upon reverse scroll
+     mirror: true,         // MANDATORY: Animates out/in when scrolling past elements
+     offset: 40,           // Triggers early enough for a seamless reading experience
+     disable: 'mobile'     // Set to false or omit if mobile AOS is preferred
+   });
+   ```
+
+C. FILTER CHIPS & DYNAMIC TAB REFRESH HOOK:
+   Whenever interactive filter chips (e.g. on `insurance/index.html`) or tabs toggle
+   element visibility, ALWAYS trigger an AOS refresh so elements don't get stuck hidden:
+   ```javascript
+   document.querySelectorAll('.chip, [data-filter]').forEach(function (button) {
+     button.addEventListener('click', function () {
+       // Filter logic here...
+       if (window.AOS) {
+         setTimeout(function () {
+           AOS.refresh();
+         }, 50);
+       }
+     });
+   });
+   ```
+
+D. DESIGN-BASED DIRECTIONAL RULES BY COMPONENT:
+
+   1. Hero Section:
+      - Left column (Eyebrow badge, H1, lead paragraph, CTA buttons):
+        `data-aos="fade-right"` (staggered with 100ms, 200ms, 300ms delays)
+      - Right column (Hero visual, illustration, form, or stat card):
+        `data-aos="fade-left"` (`data-aos-delay="200"`)
+
+   2. Section Headers (Eyebrow badge, H2 heading, subtext):
+      - Badge: `data-aos="fade-up"`
+      - Heading H2: `data-aos="fade-up"` (`data-aos-delay="100"`)
+      - Subtext paragraph: `data-aos="fade-up"` (`data-aos-delay="150"`)
+
+   3. Card Grids (3-Column, 4-Column, Feature Cards, Pillars):
+      - Card 1: `data-aos="fade-up"` `data-aos-delay="100"`
+      - Card 2: `data-aos="fade-up"` `data-aos-delay="200"`
+      - Card 3: `data-aos="fade-up"` `data-aos-delay="300"`
+      - Card 4: `data-aos="fade-up"` `data-aos-delay="400"`
+
+   4. Two-Column Split Sections (Text + Image):
+      - Text content column: `data-aos="fade-right"`
+      - Supporting image / comparison visual: `data-aos="fade-left"` (`data-aos-delay="150"`)
+
+   5. Step-by-Step Advisory Journey / Process Flow:
+      - Step 1: `data-aos="fade-up"` `data-aos-delay="100"`
+      - Step 2: `data-aos="fade-up"` `data-aos-delay="200"`
+      - Step 3: `data-aos="fade-up"` `data-aos-delay="300"`
+      - Step 4: `data-aos="fade-up"` `data-aos-delay="400"`
+      - Step 5: `data-aos="fade-up"` `data-aos-delay="500"`
+
+   6. Frequently Asked Questions (FAQ Accordions) - MANDATORY STAGGERED DELAYS:
+      Every single FAQ accordion item must have its own progressive delay so that
+      the entire list cascades smoothly:
+      - FAQ Item 1: `data-aos="fade-up"` `data-aos-delay="100"`
+      - FAQ Item 2: `data-aos="fade-up"` `data-aos-delay="150"`
+      - FAQ Item 3: `data-aos="fade-up"` `data-aos-delay="200"`
+      - FAQ Item 4: `data-aos="fade-up"` `data-aos-delay="250"`
+      - FAQ Item 5: `data-aos="fade-up"` `data-aos-delay="300"`
+      - FAQ Item 6+: `data-aos="fade-up"` `data-aos-delay="350"`
+
+   7. CTA Banners & Promotional Strips:
+      - Entire CTA container or card: `data-aos="zoom-in"` `data-aos-duration="600"`
+
+   8. Footer Columns:
+      - Column 1 (Brand & Regs): `data-aos="fade-up"` `data-aos-delay="100"`
+      - Column 2 (Products): `data-aos="fade-up"` `data-aos-delay="200"`
+      - Column 3 (Claims & Support): `data-aos="fade-up"` `data-aos-delay="300"`
+      - Column 4 (Contact & Address): `data-aos="fade-up"` `data-aos-delay="400"`
+
+
+# ------------------------------------------------------------------------------
+# 8. STANDARDIZED UI PILL BADGE DESIGN
+# ------------------------------------------------------------------------------
+Every section eyebrow, category indicator, and status label should use standard
+Bootstrap-compatible pill badges matching Template 2's theme colors:
+```html
+<span class="badge bg-primary-subtle text-primary fw-bold px-3 py-2 rounded-pill mb-3" data-aos="fade-up">
+  <i class="bi bi-shield-check me-1"></i> [SECTION / CATEGORY TITLE]
+</span>
+```
+Variants:
+- Health/Emergency: `bg-danger-subtle text-danger`
+- Success/Cashless: `bg-success-subtle text-success`
+- Corporate/Warning: `bg-warning-subtle text-warning`
+- Info/Advisory: `bg-info-subtle text-info`
+
+
+# ------------------------------------------------------------------------------
+# 9. MASTER DIRECTORY HUB (`insurance/index.html`) BLUEPRINT
+# ------------------------------------------------------------------------------
+The master insurance directory acts as the central hub for policy discovery:
+1. Directory Hero Section:
+   - Dynamic title: "Independent Insurance Advisory & Multi-Insurer Portfolios"
+   - Subtitle emphasizing IRDAI Direct Broker status and 30+ insurer comparisons.
+   - 4 Live Counter / Metric Boxes:
+     * 100% Independent Fiduciary Representation
+     * 30+ IRDAI General & Life Insurers
+     * ₹500Cr+ Client Sum Insured Advised
+     * ₹0 Zero-Cost Claims Advocacy
+2. 6 Core Pillars Grid:
+   - Health, Motor, Life, Travel, Commercial & SME, Pocket Micro-Insurance.
+3. 22+ Solutions Catalog with Interactive Filter Chips:
+   - Filter chips: `All`, `Health`, `Motor`, `Life`, `Travel`, `Commercial & SME`.
+   - Card layout with icon, target audience, key benefits, and direct link to product page.
+4. 3-Way Broker Advantage Comparison:
+   - Direct Broker vs. Tied Single Agent vs. Web Aggregator Algorithm.
+   - Clear comparison table highlighting fiduciary duty, insurer variety, claim advocacy,
+     and offline dedicated support.
+5. 5-Step Advisory & Claim Journey:
+   - Discovery -> Multi-Quote Audit -> Objective Recommendation -> Seamless Onboarding -> Claims Advocacy.
+6. Directory FAQ Section:
+   - Staggered AOS animations (`fade-up` with progressive 50ms increments).
+7. Statutory Notice & Direct Advisory Contact Form.
+
+
+# ------------------------------------------------------------------------------
+# 10. IMAGE ASSETS, VISUAL MEDIA & LOGO STANDARDS
+# ------------------------------------------------------------------------------
+1. NO PLACEHOLDERS:
+   - Never use broken paths, `via.placeholder.com`, or unfinished placeholder graphics.
+2. ORGANIZED ASSET DIRECTORY:
+   All assets should reside under `assets/img/` structured logically:
+   - `assets/img/hero/`         - Main banner and hero graphics
+   - `assets/img/insurance/`    - Portfolio-specific photography and vector artwork
+   - `assets/img/about/`        - Office, executive, and advisory team visuals
+   - `assets/img/claims/`       - Hospital, garage, and claims assistance iconography
+   - `assets/img/partners/`     - Official high-res partner logos (30+ Indian insurers:
+                                  HDFC ERGO, ICICI Lombard, Star Health, Tata AIG,
+                                  Bajaj Allianz, Care, Niva Bupa, SBI General, etc.)
+3. MODERN FORMATS & RESPONSIVENESS:
+   - Use WebP or optimized SVG/PNG formats.
+   - Always supply descriptive `alt` tags (e.g. `alt="Comprehensive Motor Insurance Advisory"`).
+   - Use `loading="lazy"` on all images below the fold to ensure 90+ PageSpeed performance.
+
+
+# ------------------------------------------------------------------------------
+# 11. STRICT MANDATE: ZERO UI CHANGES / DO NOT DISRUPT TEMPLATE 2 UI DESIGN
+# ------------------------------------------------------------------------------
+This is the single most critical instruction when executing work on Template 2:
+- DO NOT CHANGE, REDESIGN, OR REWRITE TEMPLATE 2'S EXISTING UI.
+- Respect and preserve Template 2's native UI layout, visual design, cards, hero
+  compositions, color palettes, fonts, and CSS styling classes.
+- DO NOT delete, alter, or rewrite existing CSS classes or layout wrappers.
+- Seamlessly INJECT the rich content, 48 pages, AOS animation attributes, and verified
+  links INTO Template 2's existing UI containers without changing the visual style.
+- If Template 2 uses specific card classes, grid markup, or styling tokens, KEEP THEM
+  EXACTLY AS THEY ARE. Only populate the headings, text, badges, icons, tables, and lists.
+
+
+# ------------------------------------------------------------------------------
+# 12. EXHAUSTIVE PAGE-BY-PAGE CONTENT & COPYWRITING SPECIFICATIONS
+# ------------------------------------------------------------------------------
+
+A. HOMEPAGE (`index.html`):
+   - Hero Section: High-impact broker positioning: "Independent Insurance Advisory Built Around Your Real Protection Needs."
+   - Lead copy: "Evaluate verified policies across 30+ leading IRDAI-registered insurers. Get unbiased coverage comparisons and dedicated claims advocacy from day one."
+   - Primary CTAs: "Explore Insurance Portfolios" (`insurance/index.html`) and "Talk to an Advisor" (`services/advisor-support.html`).
+   - 6 Core Categories Strip: Health, Motor, Life, Travel, Business & SME, Pocket Micro-Insurance.
+   - Lifecycle Risk Section ("Insurance That Adapts Across Every Life Stage"):
+     * Starting Out (first salary, early healthcare & term cover)
+     * First Vehicle (mandatory TP liability + zero-depreciation OD)
+     * Building a Family (family floater health + comprehensive term risk)
+     * Buying a Home (Bharat Griha Raksha structure & contents cover)
+     * Scaling a Business (fire, liability, marine cargo, and group health)
+     * Planning Ahead (retirement preservation & wealth succession)
+   - "Why Independent Broking Matters": Direct Broker vs. Tied Single-Company Agent vs. Algorithm Aggregator.
+   - Service Cards ("Support When You Need It Most"):
+     * Card 1: "Claims Support Desk" (`services/claim-support.html`) - Dedicated claims champions, file audit, and TPA liaison.
+     * Card 2: "Renewal Support" (`services/renewals.html`) - NCB protection and continuous waiting period preservation.
+     * Card 3: "Advisor Support" (`services/advisor-support.html`) - Direct consultation with certified insurance specialists.
+   - Insurer Ecosystem Marquee / Grid: 30+ official partner logos.
+   - Educational Articles & Guides Grid: 3-column article cards linking to `/resources/article-detail.html`.
+   - Comprehensive FAQs: Staggered AOS accordion answering 6 key client questions (solicitation, claims advocacy, broker fee disclosure).
+
+B. INSURANCE PRODUCT PAGES (`/insurance/`):
+   Every product page must contain:
+   - Dedicated Hero with Category Eyebrow Badge, Benefit H1, and Dual CTAs.
+   - At-a-Glance Facts Strip (Sum Insured range, Network Cashless providers, Claim assistance).
+   - "What Is Covered" (Explicit inclusions) vs. "What Is Excluded" (Transparent limits).
+   - Plan Comparison Table (Variants, Sub-limits, Deductible options, Best for).
+   - Chronological Advisory Journey (Audit -> Compare -> Onboard -> Claim Support).
+   - Category-Specific FAQs with staggered AOS delays.
+   - Statutory Solicitation Disclaimer.
+
+C. SERVICES DIRECTORY (`/services/`):
+   - `services/claims.html` (Claims Process & Guidance):
+     * Detailed process breakdown for Health (Cashless vs. Reimbursement), Motor (Spot survey & cashless garage), Life (Death intimation & nominee documentation), Travel, and Property.
+     * Mandatory callout banner linking to `claim-support.html` for active claim desk assistance.
+   - `services/claim-support.html` (Dedicated Claims Support Desk):
+     * Broker claims advocacy desk, pre-submission file scrutiny, surveyor coordination, TPA query resolution, Ombudsman escalation support.
+     * Mandatory callout banner linking to `claims.html` for filing guidelines and document checklists.
+   - `services/renewals.html` (Policy Renewals):
+     * Timely renewal tracking (30-45 days advance alert), NCB protection (up to 50%), and continuity benefit retention.
+   - `services/policy-support.html` (Policy Servicing):
+     * Mid-term endorsements, name/address corrections, nominee updates, vehicle endorsements, and policy copy retrieval.
+   - `services/advisor-support.html` (Dedicated Advisor Support):
+     * Zero-pressure portfolio audits, coverage gap analysis, and tailored policy recommendations.
+
+D. COMPANY DIRECTORY (`/company/`):
+   - `company/about.html`: Corporate lineage, fiduciary philosophy, leadership profiles, and adherence to IRDAI Code of Conduct.
+   - `company/why-us.html`: The 5 core pillars of broker independence (Unbiased comparison, 30+ insurers, claims advocacy, lifetime support, zero client fees).
+   - `company/partners.html`: Complete directory of 30+ IRDAI Life and General Insurance Partners.
+   - `company/contact.html`: Physical branch office addresses, phone helplines, support emails, and embedded interactive map.
+   - `company/careers.html`: Culture, values, and open positions in underwriting, claims, and advisory.
+   - `company/grievance.html`: 4-Tier IRDAI grievance redressal mechanism, Principal Officer contact, and Insurance Ombudsman territorial jurisdiction details.
+
+E. RESOURCES & KNOWLEDGE DIRECTORY (`/resources/`):
+   - `resources/index.html`: Central knowledge library hub.
+   - `resources/insurance-guides.html`: In-depth buyer guides across health, motor, life, and corporate policies.
+   - `resources/articles.html` & `resources/article-detail.html`: Educational editorial content on policy nuances, tax deductions, and claim filing tips.
+   - `resources/glossary.html`: Alphabetical glossary of 100+ insurance terms (Co-pay, IDV, Incurred Claim Ratio, Sub-limit, TPA, Grace Period).
+   - `resources/faq.html`: Master FAQ repository organized by category.
+
+F. LEGAL & STATUTORY DIRECTORY (`/legal/`):
+   - `legal/privacy.html`: Compliance with Information Technology Act & SPDI rules.
+   - `legal/terms.html`: Intermediary terms of service and website usage agreement.
+   - `legal/disclaimer.html`: IRDAI solicitation notice, independent intermediary limits, and underwriter liability disclaimer.
+   - `legal/cookie-policy.html`: Transparent tracking, analytics, and cookie controls.
+   - `legal/accessibility.html`: WCAG 2.1 compliance and accessible browsing standards.
+
+
+# ------------------------------------------------------------------------------
+# 13. STEP-BY-STEP AGENT IMPLEMENTATION CHECKLIST FOR TEMPLATE 2
+# ------------------------------------------------------------------------------
+Follow this strict phased checklist when transforming Template 2:
+
+Phase 1: UI Preservation & Layout Audit
+[ ] Audit Template 2's native HTML structure, CSS files, and visual components.
+[ ] Confirm ZERO UI modifications will occur to existing layout, styling, and classes.
+[ ] Ensure `html, body { overflow-x: clip; }` is applied to avoid sticky navbar breakage.
+[ ] Add `.header-area.compact` styling to the existing header without altering its design.
+
+Phase 2: Navigation & Header Synchronization
+[ ] Implement the sticky header with `position: sticky; top: 0; z-index: 1030;`.
+[ ] In `main.js`, bind the scroll listener to toggle `.compact` on `window.scrollY > 60`.
+[ ] Verify that EVERY single page (all 48 pages) has the "All Insurance Portfolios" menu
+    item with `<hr class="dropdown-divider">` in both desktop and mobile views.
+[ ] Verify that the Services dropdown across all 48 pages displays:
+    - "Claims Process & Guidance" (`services/claims.html`)
+    - "Dedicated Claim Support Desk" (`services/claim-support.html`)
+
+Phase 3: Content Ingestion & Page Structure (Preserving Template 2 UI)
+[ ] Generate or map all 48 pages across root, `/insurance/`, `/services/`, `/company/`, `/resources/`, and `/legal/`.
+[ ] Inject verified IRDAI broker content into Template 2's native containers and sections.
+[ ] Ensure homepage service card links to `services/claim-support.html`.
+[ ] Ensure cross-linking callouts are present between `services/claims.html` and `services/claim-support.html`.
+[ ] Ensure mandatory statutory disclaimer is present in all page footers.
+[ ] Omit `<link rel="canonical">` until live production domain is formally deployed.
+
+Phase 4: AOS Animation Implementation (Zero UI Disruption)
+[ ] Initialize AOS in `main.js` with `duration: 550, once: false, mirror: true, offset: 40`.
+[ ] Apply `data-aos="fade-right"` to hero left columns and `data-aos="fade-left"` to hero visuals.
+[ ] Apply staggered `data-aos="fade-up"` (100ms, 200ms, 300ms) across all card grids.
+[ ] Apply progressive delays (`100ms`, `150ms`, `200ms`, `250ms`, `300ms`) across all FAQ items.
+[ ] Attach `AOS.refresh()` to filter chip and tab click events with 50ms timeout.
+
+Phase 5: Media & Image Validation
+[ ] Validate that all image paths in `assets/img/` are intact and verified.
+[ ] Ensure partner insurer logos and portfolio icons display crisply within Template 2's containers.
+
+Phase 6: Quality Assurance & Cross-Device Audit
+[ ] Confirm Template 2's native UI design, cards, and colors are 100% preserved.
+[ ] Verify zero horizontal scrollbars across all screen widths (320px to 4K).
+[ ] Test reverse scrolling to confirm bidirectional AOS animations trigger smoothly.
+[ ] Test mobile hamburger menu and ensure all links navigate to correct relative paths.
+
+# ==============================================================================
+# END OF PROMPT-CONTENT SPECIFICATION
+# ==============================================================================

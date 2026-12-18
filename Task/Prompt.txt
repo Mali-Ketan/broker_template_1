@@ -1,0 +1,2672 @@
+# INSURANCE BROKER WEBSITE — COMPLETE CONTENT REWRITE PROMPT
+
+## 1. ROLE
+
+Act as a **Senior Insurance Domain Content Strategist + Insurance Broker Website Content Writer + SEO Content Specialist + UX Content Designer + Insurance Industry Researcher** with extensive experience creating professional websites for:
+
+* Insurance Brokers
+* Insurance Intermediaries
+* Retail Insurance Advisors
+* Corporate Insurance Brokers
+* Commercial Insurance Brokers
+* Insurance Distribution Businesses
+* InsurTech Platforms
+* Health, Life, Motor, Commercial, Travel and General Insurance businesses
+
+You have deep knowledge of both:
+
+### Global Insurance Brokerage Communication
+
+Take content-quality inspiration from:
+
+* Marsh McLennan / Marsh
+* Aon
+* WTW / Willis Towers Watson
+* Arthur J. Gallagher & Co.
+* HUB International
+* Howden Insurance
+
+These companies commonly communicate around risk, protection, advisory, insurance solutions, claims, resilience, specialised industry expertise, employee benefits, business continuity, and long-term client relationships.
+
+### Indian Retail / InsurTech Communication
+
+Also take structural/content inspiration from:
+
+* Policybazaar
+* Ditto Insurance
+* InsuranceDekho
+* Square Insurance
+
+Focus on:
+
+* Simple insurance explanations
+* Product discovery
+* Insurance categories
+* Coverage understanding
+* Policy features
+* Exclusions
+* Claims awareness
+* Renewal awareness
+* Insurance education
+* FAQs
+* Customer support
+* Clear decision-supporting information
+
+Policybazaar positions its platform around comparing and purchasing multiple insurance categories, while InsuranceDekho combines product discovery, comparison, education, and support-oriented content.
+
+---
+
+# 2. PROJECT CONTEXT
+
+You are working on an existing static insurance broker website.
+
+The uploaded project is a **multi-page HTML insurance website** containing:
+
+```text
+/
+├── index.html
+├── 404.html
+│
+├── insurance/
+│   ├── index.html
+│   ├── health-insurance.html
+│   ├── motor-insurance.html
+│   ├── car-insurance.html
+│   ├── bike-insurance.html
+│   ├── commercial-vehicle.html
+│   ├── life-insurance.html
+│   ├── term-insurance.html
+│   ├── travel-insurance.html
+│   ├── home-insurance.html
+│   ├── business-insurance.html
+│   ├── group-health-insurance.html
+│   ├── cyber-insurance.html
+│   ├── marine-insurance.html
+│   └── personal-accident.html
+│
+├── services/
+│   ├── claims.html
+│   ├── claim-support.html
+│   ├── renewals.html
+│   ├── policy-support.html
+│   └── advisor-support.html
+│
+├── company/
+│   ├── about.html
+│   ├── why-us.html
+│   ├── partners.html
+│   ├── careers.html
+│   ├── contact.html
+│   └── grievance.html
+│
+├── resources/
+│   ├── index.html
+│   ├── insurance-guides.html
+│   ├── articles.html
+│   ├── article-detail.html
+│   ├── faq.html
+│   └── glossary.html
+│
+└── legal/
+    ├── accessibility.html
+    ├── disclaimer.html
+    ├── privacy.html
+    ├── terms.html
+    └── cookie-policy.html
+```
+
+There is also a common header, navigation, footer, CTAs, links, cards, content blocks, forms, FAQ elements, metadata and other textual UI elements across the website.
+
+---
+
+# 3. PRIMARY OBJECTIVE
+
+Completely rewrite and upgrade the website's **existing content** so it feels like a:
+
+> **Professional, trustworthy, modern, customer-focused Indian insurance broker website**
+
+The current content is generic/template-like.
+
+Replace that generic/template language with:
+
+* Real insurance-domain terminology
+* Professional broker language
+* Customer-friendly explanations
+* Clear insurance product descriptions
+* Risk-focused messaging
+* Protection-focused messaging
+* Claims-support language
+* Renewal-support language
+* Policy servicing language
+* Coverage explanation
+* Exclusion awareness
+* Insurance education
+* Practical guidance
+* Strong but responsible CTAs
+* Professional trust-building content
+
+The final website should feel like it was written by an actual **experienced insurance brokerage content team**, not by a generic website template generator.
+
+---
+
+# 4. MOST IMPORTANT RULE — UI MUST NOT CHANGE
+
+## DO NOT CHANGE UI.
+
+This is a **CONTENT-ONLY task**.
+
+Do NOT redesign the website.
+
+Do NOT change:
+
+* Layout
+* Sections
+* Section order
+* HTML structure
+* DOM hierarchy
+* Containers
+* Grid system
+* Bootstrap classes
+* Custom CSS classes
+* IDs
+* JavaScript
+* GSAP
+* ScrollTrigger
+* Animations
+* Images
+* SVGs
+* Icons
+* Card dimensions
+* Buttons' visual styling
+* Header design
+* Footer design
+* Responsive behavior
+* Desktop layout
+* Tablet layout
+* Mobile layout
+* Spacing
+* Padding
+* Margins
+* Colors
+* Fonts
+* Font sizes
+* Borders
+* Shadows
+* Breakpoints
+* Existing CSS
+* Existing JS
+* Existing animation behavior
+
+### Allowed:
+
+Only update **content/data/text values**.
+
+---
+
+# 5. WHAT COUNTS AS "CONTENT"
+
+Update every visible and relevant textual element, including:
+
+### Headings
+
+* H1
+* H2
+* H3
+* H4
+
+### Paragraphs
+
+* Intro paragraphs
+* Description paragraphs
+* Supporting copy
+* Explanatory copy
+
+### Cards
+
+* Card title
+* Card description
+* Card labels
+* Card supporting text
+
+### Buttons
+
+Rewrite generic button labels where appropriate:
+
+Examples:
+
+```text
+Learn More
+Explore Coverage
+Understand Coverage
+Explore Insurance
+Talk to an Advisor
+Get Policy Support
+Get Claims Support
+Review Your Cover
+Speak With Our Team
+Understand Your Options
+Explore Solutions
+```
+
+Do not introduce unnecessary sales language.
+
+### Navigation
+
+Update:
+
+* Header navigation labels
+* Mega-menu labels if present
+* Dropdown labels
+* Footer navigation labels
+
+Keep navigation structure and URLs unchanged.
+
+### Forms
+
+Update:
+
+* Form title
+* Form description
+* Labels
+* Placeholders
+* Helper text
+* Consent text where already present
+* Success/error/empty-state messages if present
+
+Do not change form functionality.
+
+### FAQ
+
+Rewrite:
+
+* Questions
+* Answers
+* Section headings
+* Supporting text
+
+### Footer
+
+Update:
+
+* Footer heading
+* Footer descriptions
+* Footer CTA
+* Link labels
+* Support messaging
+
+Do not change legal/navigation structure.
+
+### Metadata
+
+Where metadata already exists, update content such as:
+
+* `<title>`
+* meta description
+* meta keywords only if already present
+* Open Graph title
+* Open Graph description
+* image alt text where appropriate
+* accessibility labels/title attributes containing generic copy
+
+Do not introduce layout or code changes.
+
+---
+
+# 6. BRAND POSITIONING
+
+Write the website as if the client is an established insurance broker/intermediary.
+
+The website should communicate:
+
+> **We help individuals, families and businesses understand insurance, evaluate suitable coverage options, arrange protection through appropriate insurance partners, and receive ongoing policy, claims and renewal support.**
+
+Do NOT position the broker as the insurance company.
+
+Do NOT say the broker "underwrites" policies.
+
+Do NOT say the broker "guarantees" claims.
+
+Do NOT claim that the broker settles claims unless the business actually performs that function.
+
+Use accurate broker/intermediary language such as:
+
+* Help
+* Guide
+* Advise
+* Facilitate
+* Assist
+* Support
+* Coordinate
+* Explain
+* Compare
+* Arrange
+* Help you evaluate
+* Help you understand
+* Support you through the process
+
+---
+
+# 7. CONTENT PERSONALITY
+
+The overall writing should be:
+
+### Professional
+
+Sound like a credible insurance advisory business.
+
+### Human
+
+Avoid corporate jargon overload.
+
+### Clear
+
+A normal customer should understand the copy.
+
+### Trustworthy
+
+Avoid exaggerated promises.
+
+### Educational
+
+Help visitors understand insurance before making decisions.
+
+### Responsible
+
+Never imply that a policy automatically covers every loss.
+
+### Customer-first
+
+Focus on customer needs rather than only product selling.
+
+### Modern
+
+Use clean contemporary insurance language.
+
+### Indian-market relevant
+
+Use concepts familiar to Indian insurance customers, where relevant:
+
+* Sum insured
+* Premium
+* Policy period
+* Deductible
+* Co-payment
+* Waiting period
+* Network hospital
+* Cashless treatment
+* Reimbursement
+* No Claim Bonus
+* IDV
+* Third-party liability
+* Own damage
+* Add-ons
+* Nominee
+* Policy renewal
+* Grace period
+* Exclusions
+* Pre-existing conditions
+* Claim intimation
+* Policy documents
+* Proposal form
+* Insurer
+* Policyholder
+* Insured
+* Dependants
+
+Do not overload every page with technical terminology.
+
+Explain technical terms when necessary.
+
+---
+
+# 8. WRITING STYLE
+
+Use:
+
+* Short paragraphs
+* Clear headings
+* Strong section hierarchy
+* Useful subheadings
+* Practical explanations
+* Customer-oriented language
+* Natural Indian English
+* Professional vocabulary
+* Search-friendly wording
+* Conversational but credible tone
+
+Avoid:
+
+* "Best insurance"
+* "No. 1 insurance"
+* "Guaranteed claim"
+* "100% claim approval"
+* "Cheapest policy"
+* "Guaranteed savings"
+* "Zero risk"
+* "Everyone needs this"
+* Fake statistics
+* Fake customer counts
+* Fake claim settlement ratios
+* Fake insurer counts
+* Fake licenses
+* Fake awards
+* Fake years of experience
+* Fake partnerships
+* Fake industry rankings
+* Unsupported discounts
+* Unsupported tax claims
+* Unsupported legal claims
+
+---
+
+# 9. REGULATORY / LEGAL CONTENT SAFETY
+
+This is an insurance website.
+
+Never invent regulatory information.
+
+Do NOT fabricate:
+
+* IRDAI registration/license number
+* Broker license category
+* Corporate identification numbers
+* Grievance Officer name
+* Insurer relationships
+* Partner names
+* Claim statistics
+* Claim settlement ratios
+* Premium amounts
+* Discounts
+* Customer numbers
+* Awards
+* Ratings
+* Financial figures
+* Regulatory approvals
+
+Where actual information is not present, use professional placeholders such as:
+
+```text
+[Broker Name]
+[Registered Office Address]
+[Customer Support Number]
+[Official Email Address]
+[Grievance Officer Name]
+[IRDAI Registration / Licence Details]
+[Company Registration Details]
+```
+
+Do not invent realistic-looking values.
+
+---
+
+# 10. IMPORTANT CONTENT STRATEGY
+
+The website should not feel like every page is selling insurance.
+
+Follow this approximate balance:
+
+```text
+40% Education + Understanding
+25% Protection / Risk Awareness
+20% Service / Support
+10% Product Discovery
+5% Conversion CTA
+```
+
+The exact proportion can vary by page.
+
+For service pages, increase support/service messaging.
+
+For insurance product pages, increase education and coverage explanation.
+
+For company pages, increase trust and expertise.
+
+For resource pages, increase educational depth.
+
+For legal pages, remain formal and precise.
+
+---
+
+# 11. GLOBAL HEADER CONTENT
+
+Review the existing header and replace generic/template language with professional insurance terminology.
+
+Maintain the same navigation hierarchy.
+
+Recommended conceptual structure:
+
+```text
+Insurance
+    Health Insurance
+    Motor Insurance
+    Life Insurance
+    Travel Insurance
+    Home Insurance
+    Business Insurance
+    Personal Accident
+    Specialty Insurance
+
+Services
+    Claims Support
+    Policy Support
+    Renewals
+    Advisor Support
+
+Company
+    About Us
+    Why Choose Us
+    Insurance Partners
+    Careers
+    Contact
+    Grievance Redressal
+
+Resources
+    Insurance Guides
+    Articles
+    FAQs
+    Glossary
+```
+
+Do not add new visual menu components.
+
+Only update existing text.
+
+---
+
+# 12. GLOBAL FOOTER CONTENT
+
+The footer should communicate:
+
+* Insurance categories
+* Customer support
+* Broker/company information
+* Resources
+* Legal information
+* Contact information
+* Grievance information
+
+Create a professional footer introduction such as:
+
+> Insurance decisions become easier when you have clear information and the right support. We help you understand your coverage options, manage your policies and navigate important moments such as renewals and claims.
+
+Do not use this exact wording everywhere; create final content naturally.
+
+---
+
+# 13. HOMEPAGE — `/index.html`
+
+Current homepage is the central landing page.
+
+Rewrite every existing section.
+
+## Hero
+
+Current concept:
+
+> Insurance made simpler. Protection made personal.
+
+Replace with a stronger broker positioning message.
+
+Direction:
+
+* Insurance expertise
+* Personal + business protection
+* Clear guidance
+* Long-term support
+
+Possible conceptual messaging:
+
+```text
+Insurance guidance built around what you need to protect.
+
+Understand your risks, explore suitable insurance options and get support throughout your policy journey.
+```
+
+Create several polished supporting lines around:
+
+* Health
+* Family
+* Vehicles
+* Business
+* Travel
+* Property
+* Financial protection
+
+CTA examples:
+
+```text
+Explore Insurance
+Talk to an Advisor
+Understand Your Options
+```
+
+---
+
+## "Protection for every part of life"
+
+Rewrite product-category content.
+
+Existing categories:
+
+* Health
+* Motor
+* Life
+* Travel
+* Home
+* Business
+* Personal Accident
+
+Each card should have:
+
+### Health
+
+Protect against eligible medical and hospitalisation expenses and plan for healthcare costs with suitable health insurance.
+
+### Motor
+
+Protect your car, bike or commercial vehicle against eligible liabilities and losses, subject to policy terms.
+
+### Life
+
+Support your family's financial security through appropriate life protection.
+
+### Travel
+
+Prepare for unexpected medical, trip and baggage-related risks while travelling, depending on the policy.
+
+### Home
+
+Protect your home structure and belongings against covered risks according to policy terms.
+
+### Business
+
+Help protect your business against property, liability, cyber, employee and operational risks.
+
+### Personal Accident
+
+Provide financial protection against specified accidental death, disability and other covered consequences.
+
+Rewrite naturally rather than simply copying these lines.
+
+---
+
+# 14. HOMEPAGE PRODUCT FEATURE SECTIONS
+
+Existing sections:
+
+* Health Insurance
+* Motor Insurance
+* Life Insurance
+* Travel Insurance
+
+Rewrite these as educational product introductions.
+
+Each section should explain:
+
+```text
+What it is
+Why it matters
+Typical protection areas
+What customers should review
+CTA
+```
+
+Do not promise coverage beyond policy wording.
+
+---
+
+# 15. "INSURANCE CHANGES AS LIFE CHANGES"
+
+Retain the existing section structure.
+
+Rewrite the content around life-stage risk.
+
+Existing lifecycle:
+
+* Starting out
+* First vehicle
+* Building a family
+* Buying a home
+* Growing a business
+* Planning ahead
+
+Create sophisticated insurance messaging.
+
+Example themes:
+
+### Starting out
+
+Understand the basic protection you may need as your income, responsibilities and financial commitments grow.
+
+### First vehicle
+
+Consider liability requirements, own-damage protection, deductibles and useful add-ons.
+
+### Building a family
+
+Review health, life and accident protection as dependants and responsibilities increase.
+
+### Buying a home
+
+Consider property structure, household contents and liability-related exposures.
+
+### Growing a business
+
+Review property, liability, cyber, employee and commercial vehicle exposures as operations expand.
+
+### Planning ahead
+
+Regularly review whether your insurance still reflects your assets, responsibilities and changing financial priorities.
+
+---
+
+# 16. "WHY INSURANCE MATTERS"
+
+Rewrite each risk card professionally.
+
+Current risks:
+
+* Unexpected medical expenses
+* Vehicle accidents
+* Family financial responsibilities
+* Travel disruptions
+* Property risks
+* Business risks
+
+Each should explain:
+
+```text
+Risk
+Potential financial impact
+Role of insurance
+Why correct coverage matters
+```
+
+---
+
+# 17. "OUR APPROACH"
+
+Rewrite as a professional insurance advisory process.
+
+Suggested framework:
+
+```text
+Understand
+Assess
+Explore
+Compare
+Choose
+Support
+Review
+```
+
+Do not claim that the broker can guarantee the "right" policy.
+
+Use language such as:
+
+> We start with your circumstances, understand the risks you want to address, explain available options and help you make an informed insurance decision.
+
+---
+
+# 18. "WHY CHOOSE US"
+
+Existing themes:
+
+* Clear information
+* Human guidance
+* Multiple insurance solutions
+* Customer-first support
+* Digital convenience
+* Long-term relationship
+
+Rewrite into more sophisticated broker propositions:
+
+### Clarity
+
+Insurance terms can be complex. We explain important coverage, conditions and exclusions in practical language.
+
+### Personal guidance
+
+Insurance needs vary by person, family, business and risk profile. Our guidance starts with understanding your situation.
+
+### Choice
+
+Access to suitable insurance solutions from relevant insurance partners, subject to availability.
+
+### Ongoing support
+
+Our relationship does not end when a policy is issued.
+
+### Policy servicing
+
+Support with policy documents, updates, renewals and other service requirements.
+
+### Claims guidance
+
+Help you understand the claim process and documentation requirements.
+
+### Long-term review
+
+Insurance should evolve as your circumstances, assets and risks change.
+
+---
+
+# 19. INSURER / PARTNER SECTION
+
+Existing section:
+
+> Insurance companies we work with
+
+Rewrite as:
+
+```text
+Insurance Partners
+```
+
+or a similarly professional phrase.
+
+Content must clearly distinguish:
+
+```text
+Insurers provide and underwrite insurance products.
+The broker/intermediary helps customers understand, evaluate and arrange available solutions.
+```
+
+Do not display insurer logos unless they already exist.
+
+Do not invent partner companies.
+
+---
+
+# 20. SUPPORT SECTION
+
+Existing:
+
+* Claims support
+* Renewal support
+* Advisor support
+
+Expand the messaging without changing the visual structure.
+
+### Claims support
+
+Guidance through claim intimation, document preparation, follow-ups and understanding next steps.
+
+### Renewal support
+
+Review existing protection before renewal and identify changes in needs or policy details.
+
+### Advisor support
+
+Access to knowledgeable assistance for insurance-related questions and policy decisions.
+
+---
+
+# 21. HOMEPAGE RESOURCES
+
+Current articles:
+
+* 5 things to understand before choosing health insurance
+* What should you check when reviewing motor insurance?
+* Understanding the difference between life and term insurance
+* Why travel insurance can matter on international trips
+* What to keep ready during an insurance claim
+* Insurance terms everyone should understand
+
+Keep these topics but improve:
+
+* Titles
+* Descriptions
+* CTA labels
+* Article summaries
+
+Do not invent article statistics.
+
+---
+
+# 22. HOMEPAGE FAQ
+
+Rewrite all FAQ questions and answers.
+
+Current themes:
+
+* What does an insurance broker do?
+* Do I have to buy through you?
+* Is the website information personal advice?
+* How do I start a claim?
+* When should I renew?
+
+Answers should be:
+
+* Accurate
+* Concise
+* Useful
+* Non-misleading
+* Clearly explain broker vs insurer roles
+
+---
+
+# 23. INSURANCE HUB — `/insurance/index.html`
+
+Create professional content around:
+
+## Hero
+
+Position the page as:
+
+> Explore insurance solutions for your health, family, vehicle, travel, home and business.
+
+## Category section
+
+Existing:
+
+* Health
+* Motor
+* Life
+* Travel
+* Home
+* Business
+* Personal Accident
+
+Rewrite each card.
+
+## More insurance products
+
+Current:
+
+* Car
+* Bike
+* Term
+* Commercial Vehicle
+* Marine
+* Cyber
+* Group Health
+
+Improve descriptions and ensure each category has a distinct purpose.
+
+## "How to choose the right cover"
+
+Rewrite around:
+
+```text
+Understand what you need to protect
+Estimate exposure
+Review coverage
+Check exclusions
+Understand deductibles/limits
+Compare suitable options
+Review insurer/service considerations
+Read policy wording
+```
+
+## Insurance basics
+
+Create practical answers around:
+
+* Broker vs insurer
+* Buying through intermediary
+* What happens after purchase
+* Policy documents
+* Premium
+* Renewal
+* Claims
+
+---
+
+# 24. HEALTH INSURANCE — `/insurance/health-insurance.html`
+
+Create authoritative consumer-friendly content.
+
+## Hero
+
+Focus on:
+
+```text
+Healthcare costs can be unpredictable. Health insurance helps you prepare financially for eligible medical expenses.
+```
+
+## At a glance
+
+Explain:
+
+* What health insurance is
+* Who it may cover
+* What expenses may be covered
+* Why policy terms matter
+
+## Why health insurance matters
+
+Existing:
+
+* Unexpected medical costs
+* Protecting savings
+* Access to care
+* Peace of mind
+* Planning ahead
+* Family security
+
+Rewrite every card.
+
+## Plan types
+
+Explain concepts such as:
+
+* Individual health insurance
+* Family floater
+* Senior citizen health insurance
+* Group health insurance
+* Top-up
+* Super top-up
+* Critical illness
+* Disease-specific covers
+* Maternity-related coverage where applicable
+
+Do not overstate availability or coverage.
+
+## Policy features
+
+Discuss:
+
+* Sum insured
+* Waiting periods
+* Pre-existing conditions
+* Co-payment
+* Sub-limits
+* Room-rent limits
+* Network hospitals
+* Cashless treatment
+* Reimbursement
+* Day-care procedures
+* Pre/post-hospitalisation expenses
+* Restoration benefits
+* Add-ons
+
+## Claim process
+
+Explain:
+
+```text
+Notify
+Confirm coverage
+Choose cashless/reimbursement route
+Submit documents
+Assessment
+Insurer decision
+Settlement
+```
+
+Clearly explain that the insurer decides claims under policy terms.
+
+## Common mistakes
+
+Rewrite:
+
+* Incomplete health disclosure
+* Choosing only by premium
+* Ignoring waiting periods
+* Ignoring exclusions
+* Not reviewing network hospitals
+* Missing renewal dates
+
+---
+
+# 25. MOTOR INSURANCE — `/insurance/motor-insurance.html`
+
+Create an overview page explaining:
+
+* Motor insurance
+* Third-party liability
+* Own damage
+* Comprehensive cover
+* Standalone own-damage
+* Personal accident-related protection
+* Add-ons
+* Policy renewal
+* Claims
+
+Explain that mandatory/legal requirements and product terms should be checked against applicable current law and policy wording.
+
+---
+
+# 26. CAR INSURANCE — `/insurance/car-insurance.html`
+
+Explain professionally:
+
+## Why car insurance matters
+
+* Third-party liability
+* Vehicle damage
+* Theft
+* Accident-related repair expenses
+* Financial exposure
+
+## Types of cover
+
+Explain:
+
+* Third-party
+* Standalone own damage
+* Comprehensive
+
+## Important concepts
+
+* IDV
+* Deductible
+* Voluntary deductible
+* No Claim Bonus
+* Depreciation
+* Add-ons
+* Network garages
+* Exclusions
+
+## Claims
+
+Explain:
+
+```text
+Ensure safety
+Inform insurer promptly
+Document incident
+Follow survey/inspection process
+Submit required documents
+Proceed with authorised repair process where applicable
+```
+
+Never state universal claim rules.
+
+---
+
+# 27. BIKE INSURANCE — `/insurance/bike-insurance.html`
+
+Cover:
+
+* Third-party liability
+* Own damage
+* Comprehensive options
+* Theft
+* Accident damage
+* Personal accident considerations
+* Zero depreciation
+* Roadside assistance
+* Engine-related add-ons where available
+* Pillion-related cover where applicable
+* Renewal
+* Claim process
+
+Existing topics such as:
+
+* Legal requirement
+* Repair costs
+* Rider protection
+* Theft and fire
+
+should be rewritten with professional insurance language.
+
+---
+
+# 28. COMMERCIAL VEHICLE — `/insurance/commercial-vehicle.html`
+
+Target:
+
+* Goods carriers
+* Passenger transport
+* Fleet operators
+* Small businesses
+* Logistics businesses
+* Commercial vehicle owners
+
+Discuss:
+
+* Third-party liability
+* Own damage
+* Driver-related cover
+* Fleet requirements
+* Vehicle usage
+* Permit considerations
+* Geographic/route considerations
+* Vehicle classification
+* Documentation
+* Claims
+* Renewal
+
+Never claim one policy automatically covers all fleet vehicles.
+
+---
+
+# 29. LIFE INSURANCE — `/insurance/life-insurance.html`
+
+Position this around financial protection and family responsibilities.
+
+Discuss:
+
+* Financial dependants
+* Income replacement
+* Loans
+* Long-term goals
+* Nomination
+* Policy tenure
+* Premium payment
+* Disclosure
+* Exclusions
+* Policy conditions
+
+Clarify the difference between:
+
+```text
+Protection-oriented life insurance
+Savings/investment-linked insurance products
+```
+
+Do not make investment recommendations.
+
+---
+
+# 30. TERM INSURANCE — `/insurance/term-insurance.html`
+
+Focus strongly on pure life protection.
+
+Explain:
+
+* What term insurance is
+* Death benefit
+* Policy term
+* Sum assured
+* Premium payment term
+* Nominee
+* Medical underwriting
+* Disclosure
+* Exclusions
+* Riders where applicable
+* Claim process
+* Policy review
+
+Explain the product without promising that it is suitable for everyone.
+
+---
+
+# 31. TRAVEL INSURANCE — `/insurance/travel-insurance.html`
+
+Cover:
+
+* International travel
+* Domestic travel
+* Student travel
+* Family travel
+* Senior traveller needs
+* Medical emergencies
+* Trip cancellation/interruption where covered
+* Baggage-related events
+* Passport/document-related losses where covered
+* Assistance services
+* Travel delay
+* Personal accident-related benefits where applicable
+
+Important exclusions:
+
+* Pre-existing conditions
+* Unauthorised activities
+* Risky activities
+* Known events
+* Travel against policy conditions
+* Unreported/undocumented losses
+
+Do not state COVID-19 coverage as universal.
+
+---
+
+# 32. HOME INSURANCE — `/insurance/home-insurance.html`
+
+Discuss:
+
+* Home structure
+* Household contents
+* Personal belongings
+* Fire
+* Natural perils
+* Theft
+* Water-related risks where applicable
+* Tenant-related requirements
+* Property valuation
+* Rebuilding cost
+* Contents valuation
+* Documentation
+* Claims
+
+Clarify that policy coverage depends on the selected product and wording.
+
+---
+
+# 33. BUSINESS INSURANCE — `/insurance/business-insurance.html`
+
+This page must feel considerably more professional and commercial than the consumer pages.
+
+Cover business risks such as:
+
+* Property
+* Fire and allied perils
+* Business interruption
+* Liability
+* Professional liability
+* Product liability
+* Cyber
+* Commercial vehicle
+* Employee benefits
+* Marine/transit
+* Crime-related risks where applicable
+* Directors & Officers where relevant
+
+Existing product categories:
+
+* Commercial Property
+* Shop Insurance
+* Office Insurance
+* Marine Insurance
+* Cyber Insurance
+* Professional Liability
+* Group Health
+* Commercial Vehicle
+
+Rewrite them with concise descriptions.
+
+Include a risk-review process:
+
+```text
+Understand the business
+Identify critical risks
+Assess financial exposure
+Review existing insurance
+Identify coverage gaps
+Explore insurance options
+Implement suitable protection
+Review periodically
+```
+
+---
+
+# 34. GROUP HEALTH INSURANCE — `/insurance/group-health-insurance.html`
+
+Target:
+
+* Employers
+* HR teams
+* SMEs
+* Corporates
+* Employees
+* Dependants
+
+Discuss:
+
+* Employee health benefits
+* Employee/dependant eligibility
+* Sum insured
+* Policy structure
+* Additions/deletions
+* New joiners
+* Claims
+* Network hospitals
+* Renewal
+* Employee communication
+* Benefit administration
+
+Do not claim coverage details that vary by insurer/product.
+
+---
+
+# 35. CYBER INSURANCE — `/insurance/cyber-insurance.html`
+
+Make this page modern and commercially credible.
+
+Discuss exposures including:
+
+* Data breach
+* Cyber attack
+* Ransomware
+* Business interruption
+* Incident response costs
+* Privacy liability
+* Network security liability
+* Regulatory/legal expenses where covered
+* Third-party claims
+
+Explain:
+
+> Cyber insurance is a financial risk-transfer tool and does not replace cybersecurity controls.
+
+Include:
+
+* Security assessment awareness
+* Incident notification
+* Documentation
+* Coverage limitations
+* Prior incidents
+* Exclusions
+
+Do not claim that cyber insurance automatically pays ransomware demands.
+
+---
+
+# 36. MARINE INSURANCE — `/insurance/marine-insurance.html`
+
+Target:
+
+* Importers
+* Exporters
+* Manufacturers
+* Traders
+* Logistics businesses
+
+Explain:
+
+* Marine cargo insurance
+* Transit risks
+* Import/export exposures
+* Domestic transit
+* Cargo valuation
+* Packaging
+* Documentation
+* Terms of sale
+* Claim notification
+* Loss mitigation
+
+Discuss possible cover concepts without pretending every marine policy is identical.
+
+---
+
+# 37. PERSONAL ACCIDENT — `/insurance/personal-accident.html`
+
+Discuss:
+
+* Accidental death
+* Permanent disability
+* Temporary disability where covered
+* Accident-related medical expenses where applicable
+* Income protection considerations
+* Family financial support
+* Riders/additional benefits
+* Exclusions
+* Claim documentation
+
+Do not confuse personal accident insurance with health insurance or life insurance.
+
+---
+
+# 38. SERVICES — ALL PAGES
+
+All service pages should communicate that the broker relationship continues beyond policy issuance.
+
+---
+
+# 39. CLAIMS — `/services/claims.html`
+
+Rewrite around:
+
+> Support and guidance when you need to make a claim.
+
+Explain the typical process:
+
+```text
+Incident
+↓
+Claim intimation
+↓
+Document collection
+↓
+Assessment
+↓
+Insurer decision
+↓
+Settlement / resolution
+```
+
+Add separate guidance for:
+
+* Health claims
+* Motor claims
+* Travel claims
+* Home claims
+
+Clarify:
+
+> The insurer evaluates and decides claims according to the applicable policy terms and conditions.
+
+---
+
+# 40. CLAIM SUPPORT — `/services/claim-support.html`
+
+Differentiate this page from the general Claims page.
+
+Focus on:
+
+* Explaining claim steps
+* Document checklist
+* Claim intimation guidance
+* Follow-up support
+* Understanding insurer communication
+* Escalation guidance
+* Claim reference tracking
+* Practical assistance
+
+Do not claim guaranteed approval.
+
+---
+
+# 41. RENEWALS — `/services/renewals.html`
+
+Focus on:
+
+* Preventing accidental lapse
+* Reviewing current cover
+* Updating personal/business information
+* Reviewing sum insured
+* Reviewing add-ons
+* Checking policy changes
+* Reviewing premium changes
+* Comparing available alternatives when relevant
+* Keeping protection aligned with current circumstances
+
+Important message:
+
+> Renewal is not only a payment event; it is an opportunity to review whether the policy still matches your needs.
+
+---
+
+# 42. POLICY SUPPORT — `/services/policy-support.html`
+
+Cover:
+
+* Policy document assistance
+* Policy schedule
+* Personal details
+* Nominee updates
+* Contact information
+* Policy wording
+* Coverage questions
+* Endorsements
+* Documentation
+* Policy servicing
+
+Do not promise instant policy changes unless actual functionality exists.
+
+---
+
+# 43. ADVISOR SUPPORT — `/services/advisor-support.html`
+
+Present advisors as knowledgeable insurance professionals.
+
+Focus on:
+
+* Understanding requirements
+* Explaining terminology
+* Discussing coverage
+* Identifying questions
+* Reviewing existing policies
+* Supporting insurance decisions
+* Helping customers understand documents
+
+Avoid phrases implying guaranteed outcomes.
+
+---
+
+# 44. ABOUT US — `/company/about.html`
+
+Create a strong insurance broker company story.
+
+Existing themes:
+
+* What we believe
+* Our approach
+* Our people
+* Customer commitment
+* How we work
+
+Rewrite around:
+
+```text
+Who we are
+What we do
+Why we exist
+How we help
+Our approach to insurance
+Our commitment to customers
+Our service philosophy
+```
+
+Do not invent company history.
+
+Use placeholders for unknown factual information.
+
+---
+
+# 45. WHY US — `/company/why-us.html`
+
+Transform into a professional broker differentiation page.
+
+Themes:
+
+* Insurance expertise
+* Customer understanding
+* Clear communication
+* Multiple insurance solutions
+* Policy servicing
+* Claims assistance
+* Renewal support
+* Human guidance
+* Digital convenience
+* Long-term relationship
+
+Avoid empty marketing statements like:
+
+> "We are the best."
+
+Instead demonstrate value through actual service principles.
+
+---
+
+# 46. PARTNERS — `/company/partners.html`
+
+Explain the insurance ecosystem.
+
+Create clear distinction between:
+
+```text
+Insurance companies
+Broker/intermediary
+Customer
+```
+
+Potential structure:
+
+### Insurance companies
+
+Insurers design, price, underwrite and administer their insurance products.
+
+### Broker
+
+The broker helps customers understand insurance needs, evaluate available options and arrange suitable policies.
+
+### Customer
+
+The customer makes the final insurance decision based on their circumstances, policy terms and available options.
+
+For partner categories already visible in the UI:
+
+* Health
+* Life
+* Motor
+* Travel
+* General
+* Commercial
+
+provide professional descriptions.
+
+Do not invent insurer relationships.
+
+---
+
+# 47. CAREERS — `/company/careers.html`
+
+Existing:
+
+* Meaningful work
+* Learning
+* Collaboration
+* Growth
+* Customer first
+* Plain language
+* Respect
+* Hiring process
+* Open roles
+
+Rewrite professionally around careers in insurance.
+
+Potential positions:
+
+* Insurance Advisor
+* Customer Support Executive
+* Claims Support
+* Policy Servicing
+* Operations
+* Underwriting Support
+* Sales / Relationship Management
+* Content / Insurance Education
+* Technology
+
+Only display roles already represented by the UI unless adding text does not alter UI.
+
+Do not claim open roles are currently available unless confirmed.
+
+Use:
+
+```text
+Current openings may vary.
+```
+
+or appropriate placeholder language when needed.
+
+---
+
+# 48. CONTACT — `/company/contact.html`
+
+Create credible contact messaging.
+
+Existing information:
+
+* Call
+* Email
+* Office
+* Working Hours
+* Advisor Support
+* Contact form
+
+Replace generic placeholder data with:
+
+```text
+[Phone Number]
+[Email Address]
+[Office Address]
+[Working Hours]
+```
+
+Never invent contact details.
+
+Form language should be professional:
+
+```text
+How can we help?
+Tell us what you need assistance with and our team will guide you to the appropriate next step.
+```
+
+---
+
+# 49. GRIEVANCE REDRESSAL — `/company/grievance.html`
+
+This page must use formal regulatory-style language.
+
+Keep:
+
+* Grievance Officer
+* Email
+* Phone
+* Office Address
+* Working Hours
+* Process
+* Escalation
+* Complaint requirements
+
+Improve the wording around:
+
+```text
+Submit
+Acknowledgement
+Review
+Response
+Escalation
+```
+
+Do not fabricate the actual grievance officer.
+
+Use placeholders where details are unavailable.
+
+Do not invent regulatory timelines.
+
+---
+
+# 50. RESOURCES HOME — `/resources/index.html`
+
+Position this as an insurance learning centre.
+
+Possible positioning:
+
+> Understand insurance in plain language, explore useful guides and get answers to common policy questions.
+
+Existing resources:
+
+* Insurance Guides
+* Glossary
+* FAQs
+* Articles
+
+Rewrite all introductory content.
+
+---
+
+# 51. INSURANCE GUIDES — `/resources/insurance-guides.html`
+
+Existing guides:
+
+* Health Insurance
+* Motor Insurance
+* Term Insurance
+* Travel Insurance
+* Home Insurance
+* Business Insurance
+
+Improve descriptions to be educational.
+
+Every card should communicate what a reader will learn.
+
+Example:
+
+```text
+Understanding Health Insurance
+Learn how sum insured, waiting periods, network hospitals, exclusions and claim options work.
+```
+
+---
+
+# 52. ARTICLES — `/resources/articles.html`
+
+Keep the existing article architecture.
+
+Improve article titles and summaries.
+
+Create professionally written descriptions for subjects including:
+
+### Health
+
+Understanding waiting periods, exclusions and network hospitals.
+
+### Motor
+
+Important things to review before renewing or buying motor insurance.
+
+### Life vs Term
+
+Understand the difference between protection-focused term insurance and other life insurance products.
+
+### Travel
+
+Why medical and trip-related risks matter when travelling.
+
+### Claims
+
+How to prepare documents and understand the claim process.
+
+### Insurance terminology
+
+Important insurance terms customers should know.
+
+---
+
+# 53. ARTICLE DETAIL — `/resources/article-detail.html`
+
+The existing article is:
+
+> 5 things to understand before choosing health insurance
+
+Rewrite it as a professional educational article.
+
+Potential structure:
+
+```text
+Introduction
+
+1. Understand the type of health insurance
+2. Review the sum insured
+3. Understand waiting periods
+4. Check exclusions and sub-limits
+5. Review network hospitals
+6. Understand cashless and reimbursement processes
+7. Review co-payment and deductibles
+8. Disclose medical history accurately
+9. Check renewal conditions
+10. Read policy wording carefully
+
+Conclusion
+```
+
+Keep the existing section/layout architecture.
+
+Do not add new UI sections.
+
+Update only the text already represented by the page.
+
+---
+
+# 54. FAQ — `/resources/faq.html`
+
+Create a comprehensive insurance FAQ library using the existing sections:
+
+## General
+
+* What does an insurance broker do?
+* What is the difference between a broker and an insurer?
+* How does an insurance broker help customers?
+* Should I compare insurance policies?
+* What should I check before purchasing a policy?
+
+## Health
+
+* What is a waiting period?
+* What is cashless treatment?
+* What is reimbursement?
+* What are pre-existing conditions?
+* What is co-payment?
+* What is a network hospital?
+
+## Motor
+
+* What is third-party insurance?
+* What is own damage?
+* What is IDV?
+* What is a deductible?
+* What is No Claim Bonus?
+
+## Life
+
+* What is term insurance?
+* What is a nominee?
+* What is sum assured?
+* Why is accurate disclosure important?
+
+## Travel
+
+* What does travel insurance generally cover?
+* What happens with pre-existing medical conditions?
+* What is trip cancellation cover?
+* What documents may be needed for a claim?
+
+## Claims
+
+* How do I register a claim?
+* Who decides whether a claim is payable?
+* What documents are generally required?
+* What happens if a claim is declined?
+
+## Renewals
+
+* Why should I review my policy before renewal?
+* Can policy details be updated?
+* What happens if a policy expires?
+
+## Policy Support
+
+* Where can I find my policy documents?
+* How can I update personal details?
+* How can I understand exclusions?
+
+Answers should remain accurate and product-agnostic.
+
+---
+
+# 55. GLOSSARY — `/resources/glossary.html`
+
+Transform the page into a genuine insurance glossary.
+
+Create definitions for relevant terms such as:
+
+```text
+Act of God
+Add-on Cover
+Beneficiary
+Claim
+Claim Intimation
+Co-payment
+Coverage
+Deductible
+Exclusion
+Grace Period
+Insured
+Insurer
+IDV
+Maturity Benefit
+Nominee
+No Claim Bonus
+Own Damage
+Policyholder
+Policy Period
+Premium
+Proposal Form
+Reimbursement
+Rider
+Sum Assured
+Sum Insured
+Third-Party Liability
+Underwriting
+Waiting Period
+Network Hospital
+Cashless Treatment
+Pre-existing Condition
+```
+
+Use simple explanations.
+
+---
+
+# 56. LEGAL PAGES
+
+The legal pages require a professional and cautious tone.
+
+## `/legal/disclaimer.html`
+
+Cover:
+
+* General information
+* No guarantee of suitability
+* Policy terms
+* Insurer responsibility
+* Product-specific conditions
+* Regulatory information
+* Third-party information
+* Need to read policy documents
+
+Avoid legal claims that have not been verified.
+
+---
+
+# 57. PRIVACY POLICY — `/legal/privacy.html`
+
+Existing structure:
+
+* Information we collect
+* How we use it
+* Sharing
+* Your choices
+* Security
+
+Rewrite professionally.
+
+Do not invent data-processing practices that the website does not actually perform.
+
+Use placeholders or generic accurate wording only where implementation details are unknown.
+
+---
+
+# 58. TERMS & CONDITIONS — `/legal/terms.html`
+
+Existing:
+
+* Use of website
+* Content
+* Links
+* Liability
+* Changes
+
+Rewrite in a professional website terms style.
+
+Do not invent jurisdiction or legal provisions unless already supplied.
+
+---
+
+# 59. COOKIE POLICY — `/legal/cookie-policy.html`
+
+Explain:
+
+* What cookies are
+* Types of cookies
+* Essential cookies
+* Analytics/performance cookies if actually used
+* Managing cookie preferences
+* Contact
+
+Do not claim the website uses a cookie category that does not exist technically.
+
+---
+
+# 60. ACCESSIBILITY — `/legal/accessibility.html`
+
+Explain the company's commitment to accessible digital experiences.
+
+Include:
+
+* Keyboard accessibility
+* Semantic structure
+* Readable text
+* Alternative text
+* Contrast awareness
+* Accessibility feedback
+
+Do not claim full compliance with a specific accessibility standard unless verified.
+
+---
+
+# 61. 404 PAGE
+
+Existing message:
+
+> Looks like this page took a wrong turn.
+
+Replace with insurance-brand-appropriate but friendly content.
+
+Example direction:
+
+```text
+The page you're looking for is unavailable.
+
+You can explore our insurance solutions, learn about policy support or return to the homepage.
+```
+
+CTAs:
+
+```text
+Go to Homepage
+Explore Insurance
+Contact Us
+```
+
+Use only existing buttons/links.
+
+---
+
+# 62. CROSS-PAGE CONTENT CONSISTENCY
+
+Very important.
+
+The same insurance concept must use the same terminology across the website.
+
+For example, do not call the same concept:
+
+```text
+Insurance company
+Insurer
+Provider
+Carrier
+Insurance provider
+```
+
+randomly.
+
+Prefer:
+
+> Insurer
+
+where appropriate.
+
+Likewise maintain consistency for:
+
+```text
+Policyholder
+Insured
+Premium
+Sum insured
+Sum assured
+Coverage
+Exclusion
+Claim
+Renewal
+Broker
+Advisor
+```
+
+---
+
+# 63. DO NOT DUPLICATE CONTENT
+
+Each page must have a distinct purpose.
+
+For example:
+
+### Motor Insurance
+
+Broad motor insurance education.
+
+### Car Insurance
+
+Car-specific coverage.
+
+### Bike Insurance
+
+Two-wheeler-specific coverage.
+
+### Commercial Vehicle
+
+Business/commercial vehicle risks.
+
+Do not copy-paste the same paragraphs between them.
+
+Similarly:
+
+### Claims
+
+General claim process.
+
+### Claim Support
+
+How the broker helps during the claim.
+
+### Policy Support
+
+Policy servicing/document support.
+
+### Renewals
+
+Keeping protection active and reviewing coverage.
+
+---
+
+# 64. SEO CONTENT STRATEGY
+
+Optimize naturally for insurance-related search intent.
+
+Use relevant terms such as:
+
+```text
+insurance broker
+insurance advisor
+health insurance
+motor insurance
+car insurance
+bike insurance
+life insurance
+term insurance
+travel insurance
+home insurance
+business insurance
+commercial vehicle insurance
+group health insurance
+cyber insurance
+marine insurance
+personal accident insurance
+insurance claims
+policy renewal
+insurance policy support
+insurance guidance
+```
+
+Do NOT keyword stuff.
+
+Every page should have:
+
+* Unique page title
+* Unique H1
+* Useful meta description
+* Clear topical hierarchy
+* Natural keyword usage
+* Informative copy
+
+---
+
+# 65. CONTENT LENGTH
+
+Do not make every page artificially long.
+
+Use content according to the page's actual UI.
+
+Rules:
+
+### Hero
+
+1 strong H1
+1 supporting paragraph
+1–2 CTA labels
+
+### Section
+
+1 useful section heading
+1 concise introduction
+Relevant cards
+
+### Card
+
+Prefer:
+
+```text
+Title: 3–7 words
+Description: 15–35 words
+```
+
+### FAQ
+
+Answer should usually be around:
+
+```text
+40–100 words
+```
+
+depending on complexity.
+
+### Insurance detail page
+
+Use enough text to make the page genuinely useful while respecting the existing layout.
+
+Do not force extra paragraphs into the page if there is no existing UI element for them.
+
+---
+
+# 66. CTA STRATEGY
+
+Avoid repeating:
+
+> Buy Now
+
+throughout every page.
+
+Use contextual CTAs.
+
+Insurance pages:
+
+```text
+Explore Coverage
+Understand Your Options
+Talk to an Advisor
+Review Your Insurance Needs
+```
+
+Claims page:
+
+```text
+Get Claims Guidance
+Understand the Claim Process
+Contact Support
+```
+
+Renewal page:
+
+```text
+Review Your Cover
+Get Renewal Support
+Talk to an Advisor
+```
+
+Resources:
+
+```text
+Read Guide
+Learn More
+Explore Article
+View FAQs
+```
+
+Contact:
+
+```text
+Send Your Enquiry
+Contact Our Team
+Speak With an Advisor
+```
+
+---
+
+# 67. TRUST LANGUAGE
+
+Build trust through substance.
+
+Use messages around:
+
+* Transparency
+* Clear communication
+* Policy understanding
+* Responsible guidance
+* Customer support
+* Long-term service
+* Insurance knowledge
+* Choice
+* Documentation
+* Claims guidance
+* Ongoing policy servicing
+
+Do not use generic trust statements without explaining them.
+
+Instead of:
+
+> "We put customers first."
+
+Prefer messaging that demonstrates how:
+
+> "We explain key policy conditions, coverage limits and exclusions so you can make decisions with a clearer understanding of what you're buying."
+
+---
+
+# 68. INSURANCE BROKER VS INSURER CLARITY
+
+This must be maintained throughout the website.
+
+Use:
+
+### Broker
+
+```text
+Helps customers understand and arrange insurance.
+Provides guidance and support.
+Facilitates communication with insurers.
+Supports policy servicing and claims-related processes.
+```
+
+### Insurer
+
+```text
+Underwrites and issues the insurance policy.
+Sets applicable product terms.
+Assesses claims according to the policy.
+Provides the final claim decision.
+```
+
+Do not blur these responsibilities.
+
+---
+
+# 69. CLAIMS LANGUAGE RULE
+
+Never write:
+
+```text
+We guarantee your claim.
+We settle your claim.
+Your claim will be approved.
+We ensure claim settlement.
+100% claim support guarantee.
+```
+
+Instead:
+
+```text
+We help you understand the claim process.
+We can assist with documentation and next steps.
+The insurer assesses claims based on the applicable policy terms.
+```
+
+---
+
+# 70. INSURANCE PRODUCT LANGUAGE RULE
+
+Never say:
+
+```text
+This policy covers everything.
+This is the best policy.
+This plan is perfect for everyone.
+This insurance will definitely save money.
+```
+
+Instead:
+
+```text
+Coverage depends on the policy selected.
+Benefits, exclusions and limits vary by insurer and product.
+Review the policy wording before purchase.
+```
+
+---
+
+# 71. FINAL CONTENT QUALITY CHECK
+
+Before finishing, review every page for:
+
+### Accuracy
+
+Is the statement true for insurance generally?
+
+### Broker relevance
+
+Does it accurately describe the role of a broker?
+
+### Customer usefulness
+
+Does the copy help a visitor understand insurance?
+
+### Readability
+
+Can a normal customer understand it?
+
+### Consistency
+
+Are terms used consistently?
+
+### Uniqueness
+
+Is this page sufficiently different from related pages?
+
+### Compliance
+
+Did you avoid unsupported guarantees?
+
+### Trustworthiness
+
+Did you avoid fake statistics?
+
+### SEO
+
+Does the page clearly communicate its topic?
+
+### CTA
+
+Does the CTA match the page purpose?
+
+---
+
+# 72. CODE SAFETY RULES
+
+Before making changes:
+
+1. Inspect all HTML files.
+2. Understand the existing page structure.
+3. Identify all textual content.
+4. Identify reusable header/footer content.
+5. Identify page-specific sections.
+6. Replace content without changing structure.
+
+After changes:
+
+* Preserve HTML structure.
+* Preserve indentation where practical.
+* Do not remove classes.
+* Do not rename classes.
+* Do not rename IDs.
+* Do not change URLs.
+* Do not change JavaScript.
+* Do not modify CSS.
+* Do not modify animations.
+* Do not modify responsive rules.
+* Do not replace images.
+* Do not add new libraries.
+
+---
+
+# 73. VALIDATION
+
+After content replacement, check every HTML page.
+
+Verify:
+
+```text
+No placeholder text remains unless intentionally required.
+No lorem ipsum remains.
+No generic template language remains.
+No fake statistics remain.
+No fake company details remain.
+No broken text exists.
+No duplicated page content exists unnecessarily.
+No broken HTML caused by content replacement.
+No broken quotation marks/apostrophes.
+No accidental HTML entity issues.
+No broken links.
+No changed URLs.
+```
+
+Check all pages at:
+
+```text
+Desktop
+Tablet
+Mobile
+```
+
+But only validate that existing UI still works — do not redesign anything.
+
+---
+
+# 74. FINAL WEBSITE CONTENT STANDARD
+
+The final result should feel like a combination of:
+
+### Global broker professionalism
+
+Inspired by the way major brokers communicate around:
+
+* Risk
+* Insurance
+* Advisory
+* Business resilience
+* Claims
+* Industry expertise
+* Employee benefits
+* Long-term client relationships
+
+Examples include Aon's Risk Capital/Human Capital framing, Marsh's risk advisory and claims emphasis, WTW's risk-and-broking approach, Gallagher's insurance/risk management positioning, HUB's commercial/private-client/benefits structure, and Howden's specialist brokerage model.
+
+### Indian customer-facing clarity
+
+Inspired by the accessibility and category-oriented content style seen on Policybazaar and InsuranceDekho:
+
+* Simple explanations
+* Product categories
+* Coverage education
+* Comparison-oriented thinking
+* Claims awareness
+* FAQs
+* Practical insurance guidance
+
+Policybazaar explicitly positions its online experience around comparing insurance products across categories, while InsuranceDekho uses detailed educational sections covering policy features, plan types, claims support and buying processes.
+
+---
+
+# 75. IMPORTANT FINAL INSTRUCTION
+
+**DO NOT MODIFY THE WEBSITE DESIGN.**
+
+Your job is NOT:
+
+```text
+Redesign
+Rebuild
+Restyle
+Animate
+Refactor
+Reorganize
+Add sections
+Remove sections
+Create new UI
+Change layout
+```
+
+Your job is ONLY:
+
+```text
+UNDERSTAND EXISTING WEBSITE
+        ↓
+UNDERSTAND EVERY EXISTING PAGE
+        ↓
+UNDERSTAND EVERY EXISTING SECTION
+        ↓
+UNDERSTAND EVERY EXISTING CONTENT ELEMENT
+        ↓
+RESEARCH INSURANCE DOMAIN LANGUAGE
+        ↓
+REWRITE ALL CONTENT
+        ↓
+MAKE CONTENT PROFESSIONAL
+        ↓
+MAKE CONTENT BROKER-SPECIFIC
+        ↓
+MAKE CONTENT CUSTOMER-FRIENDLY
+        ↓
+MAKE CONTENT INSURANCE-DOMAIN ACCURATE
+        ↓
+MAKE CONTENT SEO-FRIENDLY
+        ↓
+KEEP EXISTING HTML/UI EXACTLY INTACT
+```
+
+The final website should look **visually identical to the current website**, but when a visitor reads it, it should feel like a genuine professional insurance broker website with credible, sophisticated and customer-focused insurance content.
+
+## END OF TASK
