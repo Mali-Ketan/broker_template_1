@@ -3,6 +3,29 @@
     display: none
 }
 
+@media (min-width:1200px) {
+    .site-header .navbar-nav .nav-link.dropdown-toggle::after {
+        content: "";
+        position: static;
+        display: inline-block;
+        width: 7px;
+        height: 7px;
+        margin: -4px 0 0 8px;
+        border: solid currentColor;
+        border-width: 0 1.5px 1.5px 0;
+        background: none;
+        transform: rotate(45deg);
+        transform-origin: center;
+        transition: transform .2s ease, margin .2s ease
+    }
+
+    .site-header .navbar-nav .nav-link.dropdown-toggle.show::after,
+    .site-header .navbar-nav .dropdown:hover>.nav-link.dropdown-toggle::after {
+        margin-top: 4px;
+        transform: rotate(225deg)
+    }
+}
+
 @media (max-width:1199.98px) {
     body.nav-drawer-open {
         overflow: hidden
@@ -108,8 +131,28 @@
         justify-content: space-between
     }
 
-    .site-header .navbar-collapse .nav-link::after {
+    .site-header .navbar-collapse .nav-link:not(.dropdown-toggle)::after {
         display: none
+    }
+
+    .site-header .navbar-collapse .nav-link.dropdown-toggle::after {
+        content: "";
+        position: static;
+        flex: 0 0 auto;
+        width: 7px;
+        height: 7px;
+        margin: -4px 0 0 12px;
+        border: solid currentColor;
+        border-width: 0 1.5px 1.5px 0;
+        background: none;
+        transform: rotate(45deg);
+        transform-origin: center;
+        transition: transform .2s ease, margin .2s ease
+    }
+
+    .site-header .navbar-collapse .nav-link.dropdown-toggle.show::after {
+        margin-top: 4px;
+        transform: rotate(225deg)
     }
 
     .site-header .navbar-collapse .nav-link:hover,
@@ -128,6 +171,10 @@
         background: var(--cream, #f8f9fb);
         margin: 4px 0 8px 6px;
         padding: 6px 0
+    }
+
+    .site-header .navbar-collapse .dropdown-menu.show {
+        animation: mobile-submenu-open .18s ease-out
     }
 
     .site-header .navbar-collapse .dropdown-item {
@@ -157,11 +204,29 @@
         text-align: center
     }
 
+    @keyframes mobile-submenu-open {
+        from {
+            opacity: 0;
+            transform: translateY(-4px)
+        }
+
+        to {
+            opacity: 1;
+            transform: translateY(0)
+        }
+    }
+
     @media (prefers-reduced-motion:reduce) {
 
         .nav-backdrop,
-        .site-header .navbar-collapse {
+        .site-header .navbar-collapse,
+        .site-header .navbar-collapse .nav-link.dropdown-toggle::after,
+        .site-header .navbar-collapse .dropdown-menu.show {
             transition: none
+        }
+
+        .site-header .navbar-collapse .dropdown-menu.show {
+            animation: none
         }
     }
 

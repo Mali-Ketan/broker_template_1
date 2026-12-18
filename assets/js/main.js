@@ -33,6 +33,36 @@
     drawerHeader.appendChild(closeBtn);
     navDrawer.insertBefore(drawerHeader, navDrawer.firstChild);
 
+    var activeDropdowns = [];
+    var currentPath = new URL(window.location.href).pathname.replace(/\/+$/, '').toLowerCase() || '/';
+    $$('.navbar-nav a[href]', navDrawer).forEach(function (link) {
+      var href = link.getAttribute('href');
+      if (!href || href.charAt(0) === '#') return;
+      var linkUrl = new URL(href, window.location.href);
+      var linkPath = linkUrl.pathname.replace(/\/+$/, '').toLowerCase() || '/';
+      if (linkUrl.origin !== window.location.origin || linkPath !== currentPath) return;
+
+      link.classList.add('active');
+      link.setAttribute('aria-current', 'page');
+      var dropdown = link.closest('.nav-item.dropdown');
+      if (dropdown && !dropdown.classList.contains('active-page')) {
+        dropdown.classList.add('active-page');
+        var toggle = dropdown.querySelector('.dropdown-toggle');
+        var menu = dropdown.querySelector('.dropdown-menu');
+        if (toggle && menu) activeDropdowns.push({ toggle: toggle, menu: menu });
+      }
+    });
+
+    var mobileNavMq = window.matchMedia('(max-width: 1199.98px)');
+    function syncActiveDropdowns(isMobile) {
+      activeDropdowns.forEach(function (dropdown) {
+        dropdown.toggle.classList.toggle('show', isMobile);
+        dropdown.menu.classList.toggle('show', isMobile);
+        dropdown.toggle.setAttribute('aria-expanded', String(isMobile));
+      });
+    }
+    syncActiveDropdowns(mobileNavMq.matches);
+
     function openDrawer() {
       navDrawer.classList.add('mobile-open');
       navBackdrop.classList.add('show');
@@ -68,6 +98,11 @@
       desktopMq.addEventListener('change', function (e) { if (e.matches) closeDrawer(false); });
     } else if (desktopMq.addListener) {
       desktopMq.addListener(function (e) { if (e.matches) closeDrawer(false); });
+    }
+    if (mobileNavMq.addEventListener) {
+      mobileNavMq.addEventListener('change', function (e) { syncActiveDropdowns(e.matches); });
+    } else if (mobileNavMq.addListener) {
+      mobileNavMq.addListener(function (e) { syncActiveDropdowns(e.matches); });
     }
   }
   var y = $('#year'); if (y) y.textContent = new Date().getFullYear();
